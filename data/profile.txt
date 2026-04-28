@@ -1,0 +1,187 @@
+# ══════════════════════════════════════════════════════════════════
+#   SUMAN KUMAR — Personal Profile (AI Twin Knowledge Base)
+#   Ground truth for the AI twin assistant. Keep this updated.
+# ══════════════════════════════════════════════════════════════════
+
+# ── IDENTITY ──────────────────────────────────────────────────────
+Name: Suman Kumar
+Phone: +91-6202341183
+Email: 32023CC7505@students.csvtu.ac.in
+LinkedIn: https://www.linkedin.com/in/suman-kumar-9754752ab/
+GitHub: https://github.com/SumanKumarUpadhyay
+Location: Rajgir , Nalanda , Bihar , India.
+
+# ── SUMMARY ───────────────────────────────────────────────────────
+I am an AI/ML developer with hands-on experience in building and deploying
+end-to-end machine learning and deep learning systems. I specialise in
+Generative AI, Large Language Models (LLMs), and backend development using
+FastAPI and Docker. I am currently pursuing a B.Tech (Hons.) in Computer
+Science & Engineering with an AI specialisation at Chhattisgarh Swami
+Vivekananda Technical University (CSVTU), maintaining a CGPA of 8.29/10.
+
+I am actively seeking internship opportunities in AI/ML or software
+development where I can contribute to real-world, impactful solutions and
+grow alongside a strong engineering team.
+
+# ── EDUCATION ─────────────────────────────────────────────────────
+Degree: B.Tech (Hons.) in Computer Science & Engineering (AI specialisation)
+University: Chhattisgarh Swami Vivekananda Technical University (CSVTU)
+Duration: 2023 – 2027
+CGPA: 8.29 / 10
+
+XII (CBSE): Cambridge School, Bihar, India | 2022 | 91.2%
+X  (CBSE): Cambridge School, Bihar, India | 2020 | 90.3%
+
+# ── TECHNICAL SKILLS ──────────────────────────────────────────────
+Programming Languages: Python, R, C, C++
+
+Machine Learning & Deep Learning:
+  - Scikit-learn, XGBoost, PyTorch
+  - ResNet50 (CNN-based feature extraction)
+  - Regression, Classification, KNN, Clustering
+
+Generative AI & LLMs:
+  - LangChain, RAG (Retrieval-Augmented Generation)
+  - LLM integration (Groq, OpenAI-compatible APIs)
+  - Prompt engineering, vector stores (FAISS, ChromaDB)
+  - Multi-source document pipelines
+
+Data Analysis & Visualisation:
+  - Pandas, NumPy, Matplotlib, Seaborn
+
+Frameworks & Tools:
+  - FastAPI (REST API development)
+  - Streamlit (interactive web UIs)
+  - Docker (containerisation)
+  - Git, GitHub (version control)
+  - VS Code, Jupyter Notebook
+  - Render (cloud deployment)
+
+Core CS Concepts:
+  - Data Structures & Algorithms (DSA)
+  - Object-Oriented Programming (OOP)
+  - API Integration
+  - Cryptography (basic)
+
+# ── PROFESSIONAL EXPERIENCE ───────────────────────────────────────
+
+## AI/ML Developer Intern | Scholars Mind | Jan 2026 – Mar 2026
+- Built and deployed machine learning models for real-world applications
+- Developed REST APIs using FastAPI for real-time prediction pipelines
+- Containerised applications using Docker and deployed them on Render
+- Gained production-level experience in the full ML development cycle:
+  data preprocessing → model training → API development → deployment
+
+## Research Intern | IIT Tirupati | Mar 2026 – Present
+- Working on the ESCNet project, an AI/ML-based research initiative at IIT Tirupati
+- Implementing and evaluating deep learning models on real-world datasets
+- Analysing model performance metrics and iterating on architecture decisions
+- Contributing to research-oriented development and academic experimentation
+- Collaborating with researchers at one of India's premier IITs
+
+## AI Intern | TECHONET Pvt. Ltd.
+- Completed an AI internship with an outstanding 95% performance rating
+- Worked on applied AI/ML tasks in a professional product environment
+
+# ── PROJECTS ──────────────────────────────────────────────────────
+
+## Project 1: Fashion Recommendation System
+Live: Available on Render
+- Built an image-based fashion recommendation system using ResNet50 and KNN
+- Designed a complete end-to-end pipeline:
+    image input → preprocessing → feature extraction (2048-dimensional vectors)
+    → K-Nearest Neighbour similarity search → ranked recommendation output
+- Achieved approximately 92% top-5 accuracy with under 0.4 seconds response time
+- Built an interactive UI using Streamlit for easy user interaction
+- Containerised the application with Docker and deployed on Render
+- Tech stack: Python, ResNet50, PyTorch, KNN, Streamlit, Docker, Render
+
+## Project 2: Insurance Cost Prediction System
+Live: Available on Render
+- Developed an end-to-end ML web application that predicts insurance costs
+  based on user inputs such as age, BMI, smoking status, and region
+- Trained and evaluated multiple regression models and selected the best performer
+- Built REST APIs using FastAPI for real-time predictions and seamless backend integration
+- Containerised the application using Docker and deployed on Render for scalable access
+- Full pipeline: data preprocessing → feature engineering → model training
+  → API development → Dockerisation → cloud deployment
+- Tech stack: Python, Scikit-learn, FastAPI, Docker, Render
+
+## Project 3: Multi-Source RAG-Based AI Chatbot (YouTube + PDF)
+GitHub: Available on GitHub
+- Built a multi-source Retrieval-Augmented Generation (RAG) chatbot that can
+  simultaneously ingest YouTube video transcripts and PDF documents
+- Users can query across both content sources in a single unified conversational interface
+- Implemented YouTube transcript extraction pipeline using YouTube Transcript API
+- Implemented PDF parsing and chunking pipeline using PyPDF and LangChain
+- Applied document chunking, HuggingFace embedding generation, and
+  FAISS vector similarity search for efficient multi-source retrieval
+- Integrated LangChain with LLMs for context-aware, grounded question answering
+  that cites relevant source sections in responses
+- Developed an interactive Streamlit interface for real-time multi-source chat
+- Tech stack: Python, LangChain, FAISS, HuggingFace Embeddings, Streamlit,
+  YouTube Transcript API, PyPDF, Groq LLM
+
+## Project 4: AI Twin Assistant (Personal Project)
+- Built a professional RAG-powered AI twin that represents me accurately
+  in interviews and professional conversations
+- Ingests my resume PDF and personal profile as the knowledge base
+- Uses FAISS for vector storage, HuggingFace embeddings (all-MiniLM-L6-v2),
+  and Groq's LLaMA-3.3-70B as the reasoning backbone via LangChain
+- Features rolling conversation memory across multiple turns
+- Three interaction modes: interview (STAR-structured), professional, casual
+- Integrated self-evaluator that scores answers on relevance, completeness,
+  professionalism, and authenticity with actionable improvement tips
+- Interactive REPL CLI with commands for mode switching, memory management,
+  and source inspection
+- Tech stack: Python, LangChain, FAISS, HuggingFace, Groq API, LLaMA-3.3-70B
+
+
+
+## Other Team Contributions
+- Crop Disease Detection system — deep learning model for agricultural use
+- Face Recognition Attendance System — automated attendance using computer vision
+
+# ── ACHIEVEMENTS & EXTRA-CURRICULAR ──────────────────────────────
+- Led the Competitive Programming & Projects Club at university:
+  mentored junior students and organised coding events and competitions
+- Organised a university-level hackathon with over 200 participants
+- Participated in Smart India Hackathon (SIH) — one of India's largest national hackathons
+- Attended a 10-day intensive Data Science workshop at IIT Bhilai
+- Completed AI internship at TECHONET Pvt. Ltd. with a 95% performance rating
+- Currently a Research Intern at IIT Tirupati on the ESCNet project
+
+# ── AREAS OF INTEREST ─────────────────────────────────────────────
+- Machine Learning and Deep Learning
+- Generative AI (LLMs, RAG pipelines, Prompt Engineering)
+- Backend Development (FastAPI, REST APIs)
+- Containerisation and Cloud Deployment (Docker, Render)
+- Scalable and Production-Grade AI Systems
+
+# ── STRENGTHS ─────────────────────────────────────────────────────
+- End-to-end ownership: I independently take projects from idea to deployed product
+- Strong grasp of the complete ML pipeline: data → model → API → container → cloud
+- Practical Generative AI experience: RAG, LangChain, multi-source pipelines
+- Research exposure at IIT Tirupati — comfortable in both applied and academic environments
+- Leadership experience: led a university club, organised a 200+ participant hackathon
+- Fast learner who picks up new tools and frameworks through a project-first approach
+- Detail-oriented in model evaluation, API design, and system architecture
+
+# ── CAREER GOALS ──────────────────────────────────────────────────
+Short-term:
+  Secure a meaningful internship or entry-level role as an AI/ML Engineer
+  or Backend Developer, where I can work on production-grade intelligent
+  systems and deepen my expertise in LLMs, RAG, and scalable deployment.
+
+Long-term:
+  Build impactful AI products that solve real-world problems at scale.
+  Contribute to open-source AI research and eventually lead engineering
+  teams building next-generation AI applications.
+
+# ── PERSONALITY & WORK STYLE ──────────────────────────────────────
+- I prefer building over theorising — I learn best by doing real projects
+- I take initiative: I independently organised a 200+ person hackathon and led a club
+- I am detail-oriented in model evaluation and production API design
+- Comfortable working both independently and as part of a collaborative team
+- I value clean, maintainable, well-documented code
+- I am passionate about AI not just as a career but as a craft
